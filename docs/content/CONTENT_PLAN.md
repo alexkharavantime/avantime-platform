@@ -1,0 +1,52 @@
+# Content plan — avantime.lv
+
+Source of truth for the content-filling process. Human-readable plan:
+https://claude.ai/artifact/XdwGJC6kRkZsN7wrJjcgMg
+
+## Rules
+
+- Facts only from the old avantime.lv or from the owner's answers. No invented prices,
+  client counts, client names or cases.
+- Every page is written in lv, ru and en. Texts go through a PR into `fix/ponytail-audit`.
+- After a PR is merged, texts are re-entered in Strapi on the local stand
+  (`seed-pilot.js` never overwrites existing CMS pages).
+- Screenshots come only from an anonymized or demo 1C base (see the plan, section
+  "Как обезличить базу 1С").
+
+Statuses: `queued` · `needs-input` · `needs-decision` · `in-review` · `published`
+
+## Confirmed facts (2026-11-30)
+
+- "One of the first 1C franchisees in Latvia", "more than 20 years" (old home page).
+- Accounting: Latvian legislation, VAT declaration, ECB rates, counterparty fill by reg. number.
+- Trade Management: wholesale/retail/commission, several legal entities, payment calendar,
+  scanners, discount cards, serial numbers, web client.
+- Phone +371 29268089, email info@avantime.lv.
+- Prices and number of clients: not published (no source).
+
+## Pages
+
+| # | Page | Route | Wave | Status | Needed from owner | PR |
+|---|------|-------|------|--------|-------------------|----|
+| 1 | Enterprise Accounting | /solutions/buhgalteriya-predpriyatiya | 1 | in-review | Review PR; 3–4 screenshots: document journal, VAT declaration, counterparty by reg. no. | #27 |
+| 2 | Trade Management 1.3 | /solutions/ut-1-3 | 1 | in-review | Review PR; screenshots: customer order, payment calendar, discount cards / serial numbers | #27 |
+| 3 | Contacts | /contacts | 1 | needs-input | Office address and hours, or "do not show" (phone + email already known) | |
+| 4 | Home ("About" block) | / | 1 | queued | — | |
+| 5 | Manufacturing Enterprise Management (UPP) | /solutions/upravlenie-proizvodstvennym-predpriyatiem | 1 | needs-input | Offered to new clients or support only? Screenshots | |
+| 6 | Address Warehouse | /solutions/adresny-sklad | 1 | needs-input | Old site had "WMS Logistika Kortes" — still offered? Screenshots | |
+| 7 | 1C:Enterprise Platform | /solutions/platform-1c-predpriyatie | 1 | queued | — | |
+| 8 | Agent+ and mobile sales | /solutions/agent-plus | 1 | needs-input | Whose product, which devices; 2–3 app screenshots | |
+| 9 | 1C implementation and development | /solutions/1c | 2 | queued | — | |
+| 10 | Integrations & EDI, Cloud, Portals, AI | /solutions/{integrations,cloud,portals,ai} | 2 | needs-input | One real example per section (task + result, no client name) | |
+| 11 | 1C support / ITS (old site page) | new | 3 | needs-decision | Page needed? ITS offered, support format | |
+| 12 | About / 1C partner (old site pages) | new | 3 | needs-decision | Page needed? Year founded, partner status, certificates | |
+| 13 | Industry solutions: wholesale, retail, car service, transport/TMS, document flow, CRM | new | 3 | needs-decision | Which are actually sold now; the rest stay as 301 redirects only | |
+| 14 | Knowledge base (3 articles) | /knowledge | 2 | queued | — (check lv/en coverage) | |
+
+Blog and cases stay hidden until real material exists (decision 2026-11-02).
+
+## Log
+
+| Date | Change |
+|------|--------|
+| 2026-11-30 | Plan created; facts above confirmed by owner. |
