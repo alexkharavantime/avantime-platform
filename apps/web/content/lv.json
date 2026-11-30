@@ -1,38 +1,48 @@
 {
   "accounting": {
     "name": "Uzņēmuma grāmatvedība",
-    "headline": "Sakārtoti dokumenti. Pārskatāmi skaitļi.",
-    "lead": "Kuri rēķini vēl nav apmaksāti? Kāpēc atšķiras norēķinu atlikumi? Vai viss ir gatavs mēneša slēgšanai? Uzņēmuma grāmatvedības risinājums apvieno ikdienas uzskaiti vienā sistēmā. Avantime pielāgo dokumentu apstrādi un datu apriti, lai grāmatvedim būtu ērtāk pārbaudīt darījumus, atrast neatbilstības un sagatavot vajadzīgos pārskatus.",
-    "cardText": "Dokumenti, maksājumi un norēķini vienā sistēmā. Uzskaites un datu apmaiņas pielāgošana jūsu uzņēmuma darbam.",
+    "headline": "No attaisnojuma dokumenta līdz PVN deklarācijai",
+    "lead": "1C:Grāmatvedība apvieno vienā datubāzē banku un kasi, norēķinus ar pircējiem un piegādātājiem, noliktavu, pamatlīdzekļus, algas un mēneša slēgšanu. Uzskaite tiek kārtota atbilstoši Latvijas Republikas normatīvajiem aktiem. Avantime ir viens no pirmajiem 1C franšīzes partneriem Latvijā: vairāk nekā 20 gadus mēs ieviešam, pielāgojam un uzturam uzskaites sistēmas atbilstoši uzņēmumu faktiskajam darbam.",
+    "cardText": "Banka, kase, norēķini, noliktava, pamatlīdzekļi un algas vienā datubāzē. Uzskaite atbilstoši Latvijas normatīvajiem aktiem.",
     "benefits": [
       {
         "id": "benefit-1",
-        "title": "Dokumenti vienmēr atrodami",
-        "text": "Reģistrējiet saimnieciskos darījumus un atrodiet vajadzīgos dokumentus uzskaites sistēmā. Skaidra ievades kārtība palīdz izvairīties no izlaistiem vai atkārtoti ievadītiem darījumiem."
+        "title": "Visa uzskaite vienā datubāzē",
+        "text": "Banka un kase, norēķini ar darījumu partneriem, noliktava, pamatlīdzekļi un algas tiek uzskaitīti vienā programmā. Dati nav jāapkopo no dažādām tabulām un failiem."
       },
       {
         "id": "benefit-2",
-        "title": "Pārskatāmi norēķini",
-        "text": "Pārbaudiet norēķinus ar pircējiem un piegādātājiem, salīdziniet dokumentus ar maksājumiem. Tā ir vieglāk noskaidrot parādu izcelsmi un sagatavot datus atlikumu salīdzināšanai."
+        "title": "Vairāki uzņēmumi — viena datubāze",
+        "text": "Vairāku uzņēmumu uzskaiti var kārtot vienā datubāzē: kopīgi klasifikatori un atsevišķi pārskati katram uzņēmumam."
       },
       {
         "id": "benefit-3",
-        "title": "Mazāk atkārtotas datu ievades",
-        "text": "Saskaņota datu apmaiņa ar tirdzniecības sistēmu ļauj nodot grāmatvedībai vajadzīgo informāciju. Datu sastāvu un nodošanas noteikumus pielāgojam jūsu uzskaites kārtībai."
+        "title": "Skaidri norēķini",
+        "text": "Norēķini ar pircējiem un piegādātājiem redzami pēc dokumentiem un maksājumiem. Valūtu kursi tiek ielādēti no Eiropas Centrālās bankas, bet partnera rekvizīti aizpildīti pēc reģistrācijas numura."
       },
       {
         "id": "benefit-4",
-        "title": "Pārskati uzskaites pārbaudei",
-        "text": "Izmantojiet grāmatvedības pārskatus atlikumu un apgrozījuma kontrolei. Palīdzēsim izveidot ērtu datu attēlojumu un noskaidrot neatbilstības pirms perioda slēgšanas."
+        "title": "Mēneša slēgšana pa soļiem",
+        "text": "Perioda slēgšanas operācijas tiek veiktas noteiktā secībā, bet standarta pārskati palīdz pārbaudīt atlikumus un apgrozījumus pirms atskaišu iesniegšanas, tostarp PVN deklarācijas."
+      },
+      {
+        "id": "benefit-5",
+        "title": "Saikne ar tirdzniecību un algām",
+        "text": "Dati no 1C:Tirdzniecības vadības un algu programmas tiek nodoti grāmatvedībai pēc saskaņotiem noteikumiem. Apmaiņu ar citām sistēmām konfigurējam, izmantojot XML un teksta formātus."
+      },
+      {
+        "id": "benefit-6",
+        "title": "Lomas un izmaiņu vēsture",
+        "text": "Lietotāju piekļuve tiek iestatīta pēc lomām, bet notikumu žurnāls rāda, kas un kad mainīja datus. Programma darbojas gan failu, gan klienta–servera režīmā lielam lietotāju skaitam."
       }
     ],
-    "approachTitle": "Sākam ar jūsu uzskaites kārtību",
-    "approachText": "Izpētām izmantoto konfigurāciju, dokumentus un datu apmaiņu. Nosakām, ko var atrisināt ar iestatījumiem un kur nepieciešami pielāgojumi. Pirms izmaiņām vienojamies par datu pārbaudēm. Pārskatu prasības, banku formātus un lokalizācijas vajadzības precizējam konkrētajai risinājuma versijai.",
-    "ctaText": "Pastāstiet, kuri darbi grāmatvedim aizņem visvairāk laika. Palīdzēsim atrast, ko var vienkāršot.",
-    "ctaButton": "Pārrunāt grāmatvedības vajadzības",
+    "approachTitle": "Kā mēs strādājam",
+    "approachText": "Sākam ar izpēti: apskatām pašreizējo programmu, dokumentus, datu apmaiņu un pārskatu prasības. Pēc tam parādām risinājumu demo datubāzē, pārnesam klasifikatorus un atlikumus, kopā ar grāmatvedi pārbaudām datus un apmācām lietotājus. Pēc palaišanas nodrošinām uzturēšanu: atjauninājumus, konsultācijas un attālinātu palīdzību.",
+    "ctaText": "Pastāstiet, kā šobrīd tiek kārtota uzskaite un kas aizņem visvairāk laika. Ieteiksim, ar ko sākt.",
+    "ctaButton": "Pārrunāt grāmatvedību",
     "seo": {
-      "title": "Uzņēmuma grāmatvedība | Avantime",
-      "description": "Uzņēmuma grāmatvedība: dokumenti, maksājumi, norēķini un pārskati. Avantime veic iestatīšanu, pielāgošanu un datu apmaiņas izveidi."
+      "title": "1C:Grāmatvedība Latvijā — ieviešana un uzturēšana | Avantime",
+      "description": "Uzņēmuma grāmatvedība 1C: banka, kase, norēķini, noliktava, pamatlīdzekļi, algas un PVN vienā datubāzē. Avantime ieviešana un atbalsts — vairāk nekā 20 gadu pieredze."
     },
     "imageId": "accounting"
   },
