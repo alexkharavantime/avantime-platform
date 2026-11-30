@@ -10,7 +10,7 @@ https://claude.ai/artifact/XdwGJC6kRkZsN7wrJjcgMg
 - Every page is written in lv, ru and en. Texts go through a PR into `fix/ponytail-audit`.
 - After a PR is merged, texts are re-entered in Strapi on the local stand
   (`seed-pilot.js` never overwrites existing CMS pages).
-- Screenshots come only from an anonymized or demo 1C base from the owner's own configurations after
+- Screenshots come only from the owner's own 1C configurations after
   anonymization (processing to be built from their XML configuration export).
 
 Statuses: `queued` · `needs-input` · `needs-decision` · `in-review` · `published`
