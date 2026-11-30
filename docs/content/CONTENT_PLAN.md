@@ -10,8 +10,8 @@ https://claude.ai/artifact/XdwGJC6kRkZsN7wrJjcgMg
 - Every page is written in lv, ru and en. Texts go through a PR into `fix/ponytail-audit`.
 - After a PR is merged, texts are re-entered in Strapi on the local stand
   (`seed-pilot.js` never overwrites existing CMS pages).
-- Screenshots come only from an anonymized or demo 1C base (see the plan, section
-  "Как обезличить базу 1С").
+- Screenshots come only from an anonymized or demo 1C base from the owner's own configurations after
+  anonymization (processing to be built from their XML configuration export).
 
 Statuses: `queued` · `needs-input` · `needs-decision` · `in-review` · `published`
 
@@ -21,8 +21,13 @@ Statuses: `queued` · `needs-input` · `needs-decision` · `in-review` · `publi
 - Accounting: Latvian legislation, VAT declaration, ECB rates, counterparty fill by reg. number.
 - Trade Management: wholesale/retail/commission, several legal entities, payment calendar,
   scanners, discount cards, serial numbers, web client.
-- Phone +371 29268089, email info@avantime.lv.
+- Phone +371 29268089, email info@avantime.lv, office Kalnciema 87, Riga, LV-1046 (no opening hours published).
+- Products sold now: Enterprise Accounting, Trade Management, WMS (address warehouse), UPP, CRM, Document Flow, Agent+.
 - Prices and number of clients: not published (no source).
+
+## Run order
+
+Scheduled runs (Tue and Fri, morning Riga time) take pages in this order: 3, 4, 5, 6, 7, 8, 9, 13, 15, 14, 10, then 11–12 after the owner decides. Pages waiting only for screenshots are still written; screenshots are added in a later PR.
 
 ## Pages
 
@@ -30,17 +35,19 @@ Statuses: `queued` · `needs-input` · `needs-decision` · `in-review` · `publi
 |---|------|-------|------|--------|-------------------|----|
 | 1 | Enterprise Accounting | /solutions/buhgalteriya-predpriyatiya | 1 | in-review | Review PR; 3–4 screenshots: document journal, VAT declaration, counterparty by reg. no. | #27 |
 | 2 | Trade Management 1.3 | /solutions/ut-1-3 | 1 | in-review | Review PR; screenshots: customer order, payment calendar, discount cards / serial numbers | #27 |
-| 3 | Contacts | /contacts | 1 | needs-input | Office address and hours, or "do not show" (phone + email already known) | |
+| 3 | Contacts | /contacts | 1 | queued | — (address, phone, email known; no hours) | |
 | 4 | Home ("About" block) | / | 1 | queued | — | |
-| 5 | Manufacturing Enterprise Management (UPP) | /solutions/upravlenie-proizvodstvennym-predpriyatiem | 1 | needs-input | Offered to new clients or support only? Screenshots | |
-| 6 | Address Warehouse | /solutions/adresny-sklad | 1 | needs-input | Old site had "WMS Logistika Kortes" — still offered? Screenshots | |
+| 5 | Manufacturing Enterprise Management (UPP) | /solutions/upravlenie-proizvodstvennym-predpriyatiem | 1 | queued | Screenshots later | |
+| 6 | Address Warehouse (WMS) | /solutions/adresny-sklad | 1 | queued | Name of the WMS product (old site: Kortes) — asked during the run; screenshots later | |
 | 7 | 1C:Enterprise Platform | /solutions/platform-1c-predpriyatie | 1 | queued | — | |
-| 8 | Agent+ and mobile sales | /solutions/agent-plus | 1 | needs-input | Whose product, which devices; 2–3 app screenshots | |
+| 8 | Agent+ and mobile sales | /solutions/agent-plus | 1 | queued | Whose product, which devices (asked during the run); 2–3 app screenshots | |
 | 9 | 1C implementation and development | /solutions/1c | 2 | queued | — | |
 | 10 | Integrations & EDI, Cloud, Portals, AI | /solutions/{integrations,cloud,portals,ai} | 2 | needs-input | One real example per section (task + result, no client name) | |
 | 11 | 1C support / ITS (old site page) | new | 3 | needs-decision | Page needed? ITS offered, support format | |
 | 12 | About / 1C partner (old site pages) | new | 3 | needs-decision | Page needed? Year founded, partner status, certificates | |
-| 13 | Industry solutions: wholesale, retail, car service, transport/TMS, document flow, CRM | new | 3 | needs-decision | Which are actually sold now; the rest stay as 301 redirects only | |
+| 13 | CRM | new (/solutions/crm) | 2 | queued | Which CRM configuration; screenshots later | |
+| 15 | Document Flow | new (/solutions/dokumentooborot) | 2 | queued | Which configuration; screenshots later | |
+| — | Wholesale, retail, car service, transport/TMS | — | — | dropped | Not sold now: old URLs stay as 301 redirects only | |
 | 14 | Knowledge base (3 articles) | /knowledge | 2 | queued | — (check lv/en coverage) | |
 
 Blog and cases stay hidden until real material exists (decision 2026-11-02).
@@ -49,4 +56,5 @@ Blog and cases stay hidden until real material exists (decision 2026-11-02).
 
 | Date | Change |
 |------|--------|
+| 2026-11-30 | Owner answers: schedule Tue+Fri approved, office address, current product list. Screenshots will come from the owner's own configurations after an anonymization processing is built from their XML configuration export. |
 | 2026-11-30 | Plan created; facts above confirmed by owner. |
