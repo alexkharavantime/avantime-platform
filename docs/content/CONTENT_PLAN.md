@@ -25,9 +25,22 @@ Statuses: `queued` · `needs-input` · `needs-decision` · `in-review` · `publi
 - Products sold now: Enterprise Accounting, Trade Management, WMS (address warehouse), UPP, CRM, Document Flow, Agent+.
 - Prices and number of clients: not published (no source).
 
+## Base configurations (owner, 2026-11-30)
+
+Product pages name the base configuration. Purpose and general capabilities may be taken
+from public descriptions of these base configurations; Avantime-specific features come
+from the owner separately and are added later.
+
+| Site product | Base configuration | Notes |
+|---|---|---|
+| Enterprise Accounting | 1C:Бухгалтерия предприятия 1.6 (Russian) | Latvian adaptation; Latvian specifics from the owner |
+| Trade Management | 1C:Управление торговлей 10.3 (Russian) | Site currently says "1.3" — confirm the public name with the owner |
+| WMS / Address Warehouse | WMS Кортес | Specifics from the owner later |
+| Agent+ | Agent Plus | Works almost 1:1 as the original, except the exchange with Trade Management |
+
 ## Run order
 
-Scheduled runs (Tue and Fri, morning Riga time) take pages in this order: 3, 4, 5, 6, 7, 8, 9, 13, 15, 14, 10, then 11–12 after the owner decides. Pages waiting only for screenshots are still written; screenshots are added in a later PR.
+Scheduled runs (Tue and Fri, morning Riga time) take pages in this order: extend 1–2 (PR #27) with base-configuration capabilities, then 3, 4, 5, 6, 7, 8, 9, 13, 15, 14, 10, then 11–12 after the owner decides. Pages waiting only for screenshots are still written; screenshots are added in a later PR.
 
 ## Pages
 
@@ -56,5 +69,6 @@ Blog and cases stay hidden until real material exists (decision 2026-11-02).
 
 | Date | Change |
 |------|--------|
+| 2026-11-30 | Owner: name base configurations on pages (BP 1.6, UT 10.3, WMS Кортес, Agent Plus); general capabilities may come from their public descriptions. PR #27 pages to be extended with base-configuration capabilities. |
 | 2026-11-30 | Owner answers: schedule Tue+Fri approved, office address, current product list. Screenshots will come from the owner's own configurations after an anonymization processing is built from their XML configuration export. |
 | 2026-11-30 | Plan created; facts above confirmed by owner. |
