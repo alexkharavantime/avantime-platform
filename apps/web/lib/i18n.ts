@@ -287,7 +287,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
       description: 'Объединяем учёт, торговлю, склад и ваши цифровые сервисы в единую систему. Внедряем и развиваем решения на базе 1С, настраиваем обмен данными и помогаем сократить ручную работу.',
       primaryCta: 'Обсудить задачу',
       solutionsCta: 'Наши решения',
-      proofs: ['Один из первых 1С-франчайзи в Латвии', 'Более 20 лет опыта с 1С', 'От первой консультации до поддержки'],
+      proofs: ['Один из первых 1С-франчайзи в Латвии', 'Более 25 лет опыта с 1С', 'От первой консультации до поддержки'],
     },
     stripTitle: 'Решения для вашей работы',
     stripLinks: [
@@ -330,7 +330,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
       description: 'Apvienojam uzskaiti, tirdzniecību, noliktavu un jūsu digitālos pakalpojumus vienā sistēmā. Ieviešam un attīstām 1C risinājumus, iestatām datu apmaiņu un palīdzam samazināt manuālo darbu.',
       primaryCta: 'Pārrunāt uzdevumu',
       solutionsCta: 'Mūsu risinājumi',
-      proofs: ['Viens no pirmajiem 1C franšīzes partneriem Latvijā', 'Vairāk nekā 20 gadu pieredze ar 1C', 'No pirmās konsultācijas līdz atbalstam'],
+      proofs: ['Viens no pirmajiem 1C franšīzes partneriem Latvijā', 'Vairāk nekā 25 gadu pieredze ar 1C', 'No pirmās konsultācijas līdz atbalstam'],
     },
     stripTitle: 'Risinājumi jūsu darbam',
     stripLinks: [
@@ -373,7 +373,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
       description: 'We bring accounting, trade, inventory and your digital services into one system. We implement and develop 1C solutions, configure data exchange and help reduce manual work.',
       primaryCta: 'Discuss your task',
       solutionsCta: 'Our solutions',
-      proofs: ['One of the first 1C franchisees in Latvia', 'More than 20 years of 1C experience', 'From first consultation to support'],
+      proofs: ['One of the first 1C franchisees in Latvia', 'More than 25 years of 1C experience', 'From first consultation to support'],
     },
     stripTitle: 'Solutions for your work',
     stripLinks: [

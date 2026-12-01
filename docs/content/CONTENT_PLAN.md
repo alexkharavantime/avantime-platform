@@ -17,7 +17,7 @@ Statuses: `queued` · `needs-input` · `needs-decision` · `in-review` · `publi
 
 ## Confirmed facts (2026-11-30)
 
-- "One of the first 1C franchisees in Latvia", "more than 20 years" (old home page).
+- "One of the first 1C franchisees in Latvia", "more than 25 years" (owner, 2026-12-01; old site said 20+).
 - Accounting: Latvian legislation, VAT declaration, ECB rates, counterparty fill by reg. number.
 - Trade Management: wholesale/retail/commission, several legal entities, payment calendar,
   scanners, discount cards, serial numbers, web client.
@@ -69,7 +69,7 @@ Blog and cases stay hidden until real material exists (decision 2026-11-02).
 
 | Date | Change |
 |------|--------|
-| 2026-12-01 | Run 1: PR #27 extended with base configurations (BP 1.6, UT 10.3; label «1.3» kept until owner answers). Contacts: office block with address, phone, email. Home: hero proofs «one of the first 1C franchisees in Latvia», «20+ years with 1C»; footer address. |
+| 2026-12-01 | Run 1: PR #27 extended with base configurations (BP 1.6, UT 10.3; label «1.3» kept until owner answers). Contacts: office block with address, phone, email. Home: hero proofs «one of the first 1C franchisees in Latvia», «25+ years with 1C» (owner corrected from 20+); footer address. |
 | 2026-11-30 | Owner: name base configurations on pages (BP 1.6, UT 10.3, WMS Кортес, Agent Plus); general capabilities may come from their public descriptions. PR #27 pages to be extended with base-configuration capabilities. |
 | 2026-11-30 | Owner answers: schedule Tue+Fri approved, office address, current product list. Screenshots will come from the owner's own configurations after an anonymization processing is built from their XML configuration export. |
 | 2026-11-30 | Plan created; facts above confirmed by owner. |
