@@ -2,7 +2,7 @@
   "accounting": {
     "name": "Business Accounting",
     "headline": "From source document to VAT return",
-    "lead": "The solution is based on the standard 1C:Enterprise Accounting configuration, version 1.6, for financial and tax accounting, adapted to the legislation of the Republic of Latvia. Bank and cash, customer and supplier balances, inventory, fixed assets, payroll and month-end closing are kept in one database. Avantime is one of the first 1C franchise partners in Latvia: for more than 20 years we have implemented, customised and supported accounting systems around the way companies actually work.",
+    "lead": "The solution is based on the standard 1C:Enterprise Accounting configuration, version 1.6, for financial and tax accounting, adapted to the legislation of the Republic of Latvia. Bank and cash, customer and supplier balances, inventory, fixed assets, payroll and month-end closing are kept in one database. Avantime is one of the first 1C franchise partners in Latvia: for more than 25 years we have implemented, customised and supported accounting systems around the way companies actually work.",
     "cardText": "Built on 1C:Enterprise Accounting 1.6: bank, cash, balances, inventory, fixed assets and payroll in one database, in line with Latvian legislation.",
     "benefits": [
       {
@@ -42,7 +42,7 @@
     "ctaButton": "Discuss your accounting",
     "seo": {
       "title": "1C Accounting in Latvia — implementation and support | Avantime",
-      "description": "Business accounting on 1C: bank, cash, balances, inventory, fixed assets, payroll and VAT in one database. Implementation and support by Avantime, 20+ years of experience."
+      "description": "Business accounting on 1C: bank, cash, balances, inventory, fixed assets, payroll and VAT in one database. Implementation and support by Avantime, 25+ years of experience."
     },
     "imageId": "accounting"
   },
