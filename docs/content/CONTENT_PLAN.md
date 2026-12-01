@@ -48,8 +48,8 @@ Scheduled runs (Tue and Fri, morning Riga time) take pages in this order: extend
 |---|------|-------|------|--------|-------------------|----|
 | 1 | Enterprise Accounting | /solutions/buhgalteriya-predpriyatiya | 1 | in-review | Review PR; 3–4 screenshots: document journal, VAT declaration, counterparty by reg. no. | #27 |
 | 2 | Trade Management 1.3 | /solutions/ut-1-3 | 1 | in-review | Review PR; screenshots: customer order, payment calendar, discount cards / serial numbers | #27 |
-| 3 | Contacts | /contacts | 1 | queued | — (address, phone, email known; no hours) | |
-| 4 | Home ("About" block) | / | 1 | queued | — | |
+| 3 | Contacts | /contacts | 1 | in-review | — (address, phone, email; no hours) | #28 |
+| 4 | Home (hero proofs + footer address) | / | 1 | in-review | — | #28 |
 | 5 | Manufacturing Enterprise Management (UPP) | /solutions/upravlenie-proizvodstvennym-predpriyatiem | 1 | queued | Screenshots later | |
 | 6 | Address Warehouse (WMS) | /solutions/adresny-sklad | 1 | queued | Name of the WMS product (old site: Kortes) — asked during the run; screenshots later | |
 | 7 | 1C:Enterprise Platform | /solutions/platform-1c-predpriyatie | 1 | queued | — | |
@@ -69,6 +69,7 @@ Blog and cases stay hidden until real material exists (decision 2026-11-02).
 
 | Date | Change |
 |------|--------|
+| 2026-12-01 | Run 1: PR #27 extended with base configurations (BP 1.6, UT 10.3; label «1.3» kept until owner answers). Contacts: office block with address, phone, email. Home: hero proofs «one of the first 1C franchisees in Latvia», «20+ years with 1C»; footer address. |
 | 2026-11-30 | Owner: name base configurations on pages (BP 1.6, UT 10.3, WMS Кортес, Agent Plus); general capabilities may come from their public descriptions. PR #27 pages to be extended with base-configuration capabilities. |
 | 2026-11-30 | Owner answers: schedule Tue+Fri approved, office address, current product list. Screenshots will come from the owner's own configurations after an anonymization processing is built from their XML configuration export. |
 | 2026-11-30 | Plan created; facts above confirmed by owner. |
