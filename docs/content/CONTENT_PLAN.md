@@ -35,7 +35,7 @@ from the owner separately and are added later.
 
 | Site product | Base configuration | Notes |
 |---|---|---|
-| Enterprise Accounting | 1C:Бухгалтерия предприятия 1.6 (Russian) | Public name «Бухгалтерия предприятия», no version shown. Do not mention 1.6 on the site |
+| Enterprise Accounting | 1C:Бухгалтерия предприятия 1.6 (Russian) | Public name «Бухгалтерия предприятия»; Avantime Latvian version is also 1.6 (owner, 2026-12-01), not shown in page text. Do not mention 1.6 on the site |
 | Trade Management | 1C:Управление торговлей 10.3 (Russian) | Public name «Управление торговлей 1.3». Do not mention 10.3 on the site |
 | WMS / Address Warehouse | WMS Кортес | Specifics from the owner later |
 | Agent+ | Agent Plus | Works almost 1:1 as the original, except the exchange with Trade Management |
