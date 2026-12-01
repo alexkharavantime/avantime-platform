@@ -33,8 +33,8 @@ from the owner separately and are added later.
 
 | Site product | Base configuration | Notes |
 |---|---|---|
-| Enterprise Accounting | 1C:Бухгалтерия предприятия 1.6 (Russian) | Latvian adaptation; Latvian specifics from the owner |
-| Trade Management | 1C:Управление торговлей 10.3 (Russian) | Site currently says "1.3" — confirm the public name with the owner |
+| Enterprise Accounting | 1C:Бухгалтерия предприятия 1.6 (Russian) | Latvian adaptation with its own version number (ask owner); Latvian specifics from the owner |
+| Trade Management | 1C:Управление торговлей 10.3 (Russian) | Public name is the Latvian version «Управление торговлей 1.3», reworked for Latvian legislation; 10.3 is only the Russian base. Latvian versions have their own numbering |
 | WMS / Address Warehouse | WMS Кортес | Specifics from the owner later |
 | Agent+ | Agent Plus | Works almost 1:1 as the original, except the exchange with Trade Management |
 
