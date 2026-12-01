@@ -2,8 +2,8 @@
   "accounting": {
     "name": "Uzņēmuma grāmatvedība",
     "headline": "No attaisnojuma dokumenta līdz PVN deklarācijai",
-    "lead": "1C:Grāmatvedība apvieno vienā datubāzē banku un kasi, norēķinus ar pircējiem un piegādātājiem, noliktavu, pamatlīdzekļus, algas un mēneša slēgšanu. Uzskaite tiek kārtota atbilstoši Latvijas Republikas normatīvajiem aktiem. Avantime ir viens no pirmajiem 1C franšīzes partneriem Latvijā: vairāk nekā 20 gadus mēs ieviešam, pielāgojam un uzturam uzskaites sistēmas atbilstoši uzņēmumu faktiskajam darbam.",
-    "cardText": "Banka, kase, norēķini, noliktava, pamatlīdzekļi un algas vienā datubāzē. Uzskaite atbilstoši Latvijas normatīvajiem aktiem.",
+    "lead": "Risinājuma pamatā ir tipveida konfigurācija «1C:Uzņēmuma grāmatvedība», redakcija 1.6, grāmatvedības un nodokļu uzskaitei, pielāgota Latvijas Republikas normatīvajiem aktiem. Vienā datubāzē tiek kārtota banka un kase, norēķini ar pircējiem un piegādātājiem, noliktava, pamatlīdzekļi, algas un mēneša slēgšana. Avantime ir viens no pirmajiem 1C franšīzes partneriem Latvijā: vairāk nekā 20 gadus mēs ieviešam, pielāgojam un uzturam uzskaites sistēmas atbilstoši uzņēmumu faktiskajam darbam.",
+    "cardText": "Uz «1C:Uzņēmuma grāmatvedība» 1.6 bāzes: banka, kase, norēķini, noliktava, pamatlīdzekļi un algas vienā datubāzē atbilstoši Latvijas normatīvajiem aktiem.",
     "benefits": [
       {
         "id": "benefit-1",
