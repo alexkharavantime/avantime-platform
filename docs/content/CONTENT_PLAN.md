@@ -28,13 +28,14 @@ Statuses: `queued` · `needs-input` · `needs-decision` · `in-review` · `publi
 ## Base configurations (owner, 2026-11-30)
 
 Pages name only Avantime's own Latvian product versions (e.g. «Управление торговлей 1.3») and never
-say they are reworked Russian configurations (owner, 2026-12-01). The base configuration below is an
+say they are reworked Russian configurations (owner, 2026-12-01). Version numbers are not shown in visible page text either
+(owner, 2026-12-01; the trade page already hides " 1.3" at render). The base configuration below is an
 internal source only: purpose and general capabilities may be taken from its public description; Avantime-specific features come
 from the owner separately and are added later.
 
 | Site product | Base configuration | Notes |
 |---|---|---|
-| Enterprise Accounting | 1C:Бухгалтерия предприятия 1.6 (Russian) | Public name «Бухгалтерия предприятия» + Latvian version number (asked owner). Do not mention 1.6 on the site |
+| Enterprise Accounting | 1C:Бухгалтерия предприятия 1.6 (Russian) | Public name «Бухгалтерия предприятия», no version shown. Do not mention 1.6 on the site |
 | Trade Management | 1C:Управление торговлей 10.3 (Russian) | Public name «Управление торговлей 1.3». Do not mention 10.3 on the site |
 | WMS / Address Warehouse | WMS Кортес | Specifics from the owner later |
 | Agent+ | Agent Plus | Works almost 1:1 as the original, except the exchange with Trade Management |
