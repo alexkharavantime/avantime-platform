@@ -39,8 +39,8 @@
   "manufacturing": {
     "name": "Ražošanas uzņēmuma vadība (UPP)",
     "headline": "Pārskatāma ražošana — no materiāliem līdz pašizmaksai.",
-    "lead": "Pasūtījums ir pieņemts, bet vai pietiks materiālu? Kas jau saražots un kāda ir partijas pašizmaksa? Ja iepirkumi, noliktava un ražošana katrs strādā savā tabulā, atbildes jāsaliek kopā manuāli. UPP palīdz apvienot šos procesus vienā sistēmā. Avantime palīdz uzņēmumiem, kas jau izmanto UPP, sakārtot un attīstīt esošo uzskaiti.",
-    "cardText": "Materiāli, saražotā produkcija un izmaksas savstarpēji saistītā uzskaites sistēmā. Jūsu UPP iestatīšana un pilnveidošana.",
+    "lead": "Pasūtījums ir pieņemts, bet vai pietiks materiālu? Kas jau saražots un kāda ir partijas pašizmaksa? Ja iepirkumi, noliktava un ražošana katrs strādā savā tabulā, atbildes jāsaliek kopā manuāli. «Ražošanas uzņēmuma vadība» apvieno šos procesus vienā datubāzē — no plānošanas un iepirkumiem līdz izlaidei un pašizmaksas aprēķinam. Avantime, viens no pirmajiem 1C franšīzes partneriem Latvijā, jau vairāk nekā 25 gadus ievieš un attīsta uzskaites sistēmas ražošanas uzņēmumos.",
+    "cardText": "Plānošana, materiāli, produkcijas izlaide un pašizmaksa vienā datubāzē. UPP ieviešana un attīstība.",
     "benefits": [
       {
         "id": "benefit-1",
@@ -64,12 +64,12 @@
       }
     ],
     "approachTitle": "Pilnveidojam sistēmu atbilstoši jūsu darbam",
-    "approachText": "Vispirms izpētām UPP versiju, veiktos pielāgojumus un faktisko darījumu uzskaiti. Nosakām problemātiskos posmus, vienojamies par izmaiņām un pārbaudām rezultātu ar kontrolpiemēriem. Jaunam projektam atsevišķi izvērtējam piemērotāko konfigurāciju un tās uzturēšanas nosacījumus.",
+    "approachText": "Sākam ar izpēti: kā uzņēmums plāno, iepērk, ražo un uzskaita izmaksas. Ja UPP jau tiek izmantota, izpētām versiju, pielāgojumus un faktisko darījumu uzskaiti. Vienojamies par izmaiņām pa posmiem un pārbaudām rezultātu ar kontrolpiemēriem.",
     "ctaText": "Parādiet, kur dati nesakrīt vai pārskats vēl jāveido manuāli. Sāksim ar konkrēto uzdevumu.",
     "ctaButton": "Pārrunāt UPP darbību",
     "seo": {
       "title": "Ražošanas uzņēmuma vadība (UPP) | Avantime",
-      "description": "UPP: materiāli, ražošana, izmaksas un pašizmaksa. Esošās sistēmas iestatīšana, problēmu analīze un pilnveidošana ar Avantime."
+      "description": "UPP: ražošanas plānošana, materiāli, izlaide, izmaksas un pašizmaksa vienā datubāzē. Ieviešana un attīstība ar Avantime — vairāk nekā 25 gadu pieredze."
     },
     "imageId": "manufacturing"
   },
@@ -148,7 +148,7 @@
       }
     ],
     "approachTitle": "Platforma ir pamats. Konfigurācija — darba rīks.",
-    "approachText": "Platformas iespēja nenozīmē, ka tā jau ir ieviesta katrā 1C programmā. Avantime palīdz sasaistīt biznesa vajadzības, piemērotu konfigurāciju un tehnisko vidi — no iestatīšanas un integrācijām līdz esošā risinājuma attīstīšanai.",
+    "approachText": "Platformas iespēja nenozīmē, ka tā jau ir ieviesta katrā 1C programmā. Avantime palīdz sasaistīt biznesa vajadzības, piemērotu konfigurāciju un tehnisko vidi — no iestatīšanas un integrācijām līdz esošā risinājuma attīstīšanai. Vairāk nekā 25 gadu darbā ar 1C esam redzējuši, kā viena un tā pati platforma kļūst par pamatu gan nelielai grāmatvedībai, gan ražošanas uzskaitei.",
     "ctaText": "Pastāstiet, kuru uzdevumu jūsu sistēma vēl neatrisina. Pārrunāsim, kā to īstenot ar 1C.",
     "ctaButton": "Pārrunāt 1C iespējas",
     "seo": {
