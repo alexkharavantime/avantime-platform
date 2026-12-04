@@ -39,8 +39,8 @@
   "manufacturing": {
     "name": "Manufacturing Enterprise Management (UPP)",
     "headline": "See the whole production picture, from materials to cost.",
-    "lead": "The order is confirmed—but are the materials available? What has been produced, and what did the batch cost? When purchasing, the warehouse and production each use separate spreadsheets, answers take time to assemble. UPP connects these processes in a shared system. Avantime helps businesses already using UPP configure and improve their existing workflows.",
-    "cardText": "Materials, production output and costs in a connected accounting system. Configuration and improvement of your UPP solution.",
+    "lead": "The order is confirmed—but are the materials available? What has been produced, and what did the batch cost? When purchasing, the warehouse and production each use separate spreadsheets, answers take time to assemble. Manufacturing Enterprise Management connects these processes in one database, from planning and purchasing to output and cost calculation. Avantime, one of the first 1C franchisees in Latvia, has been implementing and developing accounting systems for manufacturers for more than 25 years.",
+    "cardText": "Planning, materials, production output and costs in one database. UPP implementation and development.",
     "benefits": [
       {
         "id": "benefit-1",
@@ -64,12 +64,12 @@
       }
     ],
     "approachTitle": "Improve the system around your operations",
-    "approachText": "We first review your UPP version, customisations and actual transaction workflows. We identify problem areas, agree on changes and check the results against representative examples. For a new project, we assess the appropriate application and its support arrangements separately.",
+    "approachText": "We start with an assessment of how the company plans, purchases, produces and accounts for costs. If UPP is already in use, we review your version, customisations and actual transaction workflows. We agree on changes stage by stage and check the results against representative examples.",
     "ctaText": "Show us where records disagree or a report still needs manual assembly. We will start with that specific task.",
     "ctaButton": "Discuss your UPP system",
     "seo": {
       "title": "Manufacturing Enterprise Management (UPP) | Avantime",
-      "description": "UPP for materials, production and costing. Configuration, troubleshooting and improvement of existing systems with Avantime."
+      "description": "UPP: production planning, materials, output, costs and costing in one database. Implementation and development with Avantime, more than 25 years of experience."
     },
     "imageId": "manufacturing"
   },
@@ -148,7 +148,7 @@
       }
     ],
     "approachTitle": "The platform is the foundation. The application is the working tool.",
-    "approachText": "A platform capability is not automatically available in every 1C application. Avantime helps bring together business requirements, a suitable configuration and the technical environment—from setup and integrations to the improvement of existing systems.",
+    "approachText": "A platform capability is not automatically available in every 1C application. Avantime helps bring together business requirements, a suitable configuration and the technical environment—from setup and integrations to the improvement of existing systems. In more than 25 years of working with 1C, we have seen the same platform serve as the foundation for a small accounting team and for manufacturing operations alike.",
     "ctaText": "Tell us what your current system cannot yet do. Let’s discuss how it could be implemented with 1C.",
     "ctaButton": "Explore your options with 1C",
     "seo": {
