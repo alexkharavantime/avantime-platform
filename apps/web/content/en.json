@@ -76,7 +76,7 @@
   "addressed-warehouse": {
     "name": "Bin Location Management",
     "headline": "A clear location for every item. A clear process for every pick.",
-    "lead": "The item is in stock—but someone still has to find it. If only an experienced colleague knows the right shelf, a holiday or a new shift can disrupt the work. Location-based storage links goods to a specific zone, rack and bin. The warehouse becomes easier to navigate for experienced staff and newcomers alike.",
+    "lead": "The item is in stock—but someone still has to find it. If only an experienced colleague knows the right shelf, a holiday or a new shift can disrupt the work. Location-based storage links goods to a specific zone, rack and bin. The warehouse becomes easier to navigate for experienced staff and newcomers alike. Avantime, one of the first 1C franchisees in Latvia, has been setting up warehouse accounting for more than 25 years: bin locations, receiving, put-away, order picking and stocktaking with mobile data terminals.",
     "cardText": "Find stock by location and organise put-away and order picking. We configure location-based storage around your warehouse.",
     "benefits": [
       {
@@ -106,7 +106,7 @@
     "ctaButton": "Discuss warehouse automation",
     "seo": {
       "title": "Bin Location Management | Avantime",
-      "description": "Bin location management, put-away, picking and stocktaking. Warehouse workflow and equipment configuration with Avantime."
+      "description": "Bin location management: receiving, put-away, picking and stocktaking with mobile data terminals. Implementation with Avantime, more than 25 years of experience."
     },
     "imageId": "addressed-warehouse"
   },

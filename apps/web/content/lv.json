@@ -76,7 +76,7 @@
   "addressed-warehouse": {
     "name": "Noliktavas adrešu uzskaite",
     "headline": "Katrai precei sava vieta. Katram pasūtījumam skaidra komplektēšanas kārtība.",
-    "lead": "Prece ir noliktavā, bet tā vēl jāatrod. Ja īsto plauktu zina tikai pieredzējis kolēģis, atvaļinājums vai jauna maiņa var sarežģīt darbu. Adrešu uzskaite sasaista preci ar konkrētu vietu: zonu, plauktu un šūnu. Noliktavā kļūst vieglāk orientēties gan pieredzējušiem, gan jauniem darbiniekiem.",
+    "lead": "Prece ir noliktavā, bet tā vēl jāatrod. Ja īsto plauktu zina tikai pieredzējis kolēģis, atvaļinājums vai jauna maiņa var sarežģīt darbu. Adrešu uzskaite sasaista preci ar konkrētu vietu: zonu, plauktu un šūnu. Noliktavā kļūst vieglāk orientēties gan pieredzējušiem, gan jauniem darbiniekiem. Avantime, viens no pirmajiem 1C franšīzes partneriem Latvijā, jau vairāk nekā 25 gadus pielāgo noliktavas uzskaiti: adrešu glabāšanu, pieņemšanu, izvietošanu, komplektēšanu un inventarizāciju ar datu savākšanas termināļiem.",
     "cardText": "Atrodiet preces pēc glabāšanas vietas un sakārtojiet izvietošanu un komplektēšanu. Pielāgosim adrešu uzskaiti jūsu noliktavai.",
     "benefits": [
       {
@@ -106,7 +106,7 @@
     "ctaButton": "Pārrunāt noliktavas automatizāciju",
     "seo": {
       "title": "Noliktavas adrešu uzskaite | Avantime",
-      "description": "Noliktavas adrešu uzskaite: šūnas, izvietošana, komplektēšana un inventarizācija. Darba procesu un iekārtu pielāgošana ar Avantime."
+      "description": "Noliktavas adrešu uzskaite: šūnas, pieņemšana, izvietošana, komplektēšana un inventarizācija ar datu savākšanas termināļiem. Ieviešana ar Avantime — vairāk nekā 25 gadu pieredze."
     },
     "imageId": "addressed-warehouse"
   },
