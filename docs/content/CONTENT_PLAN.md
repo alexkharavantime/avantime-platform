@@ -37,7 +37,7 @@ from the owner separately and are added later.
 |---|---|---|
 | Enterprise Accounting | 1C:Бухгалтерия предприятия 1.6 (Russian) | Public name «Бухгалтерия предприятия»; Avantime Latvian version is also 1.6 (owner, 2026-12-01), not shown in page text. Do not mention 1.6 on the site |
 | Trade Management | 1C:Управление торговлей 10.3 (Russian) | Public name «Управление торговлей 1.3». Do not mention 10.3 on the site |
-| WMS / Address Warehouse | WMS Кортес | Specifics from the owner later |
+| WMS / Address Warehouse | WMS Кортес | Public name «конфигурация Адресный склад» only; specifics from the owner later |
 | Agent+ | Agent Plus | Works almost 1:1 as the original, except the exchange with Trade Management |
 
 ## Run order
@@ -53,7 +53,7 @@ Scheduled runs (Tue and Fri, morning Riga time) take pages in this order: extend
 | 3 | Contacts | /contacts | 1 | in-review | — (address, phone, email; no hours) | #28 |
 | 4 | Home (hero proofs + footer address) | / | 1 | in-review | — | #28 |
 | 5 | Manufacturing Enterprise Management (UPP) | /solutions/upravlenie-proizvodstvennym-predpriyatiem | 1 | in-review | Avantime specifics; screenshots later | #28 |
-| 6 | Address Warehouse (WMS) | /solutions/adresny-sklad | 1 | in-review | Name of the WMS product (old site: Kortes) — asked during the run; screenshots later | |
+| 6 | Address Warehouse (WMS) | /solutions/adresny-sklad | 1 | in-review | Public name «конфигурация Адресный склад», never Кортес (owner 2026-12-11); screenshots later | #28 |
 | 7 | 1C:Enterprise Platform | /solutions/platform-1c-predpriyatie | 1 | in-review | — | #28 |
 | 8 | Agent+ and mobile sales | /solutions/agent-plus | 1 | in-review | Whose product, which devices (asked during the run); 2–3 app screenshots | |
 | 9 | 1C implementation and development | /solutions/1c | 2 | in-review | — | |
