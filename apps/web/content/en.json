@@ -1,38 +1,48 @@
 {
   "accounting": {
     "name": "Business Accounting",
-    "headline": "Organised records. A clear view of the numbers.",
-    "lead": "Which invoices are still unpaid? Why do account balances differ? Is everything ready for month-end? Business Accounting brings everyday bookkeeping into one system. Avantime configures documents and data flows to help accountants check transactions, investigate discrepancies and prepare the reports they need.",
-    "cardText": "Documents, payments and account balances in one system, configured around the way your company works.",
+    "headline": "From source document to VAT return",
+    "lead": "1C:Enterprise Accounting is a configuration for financial and tax accounting in line with the legislation of the Republic of Latvia. Bank and cash, customer and supplier balances, inventory, fixed assets, payroll and month-end closing are kept in one database. Avantime is one of the first 1C franchise partners in Latvia: for more than 25 years we have implemented, customised and supported accounting systems around the way companies actually work.",
+    "cardText": "Bank, cash, balances, inventory, fixed assets and payroll in one database, kept in line with Latvian legislation.",
     "benefits": [
       {
         "id": "benefit-1",
-        "title": "Keep documents within reach",
-        "text": "Record business transactions and find supporting documents in the accounting database. A clear entry process helps prevent missing records and duplicate entries."
+        "title": "Every area of accounting in one database",
+        "text": "Bank and cash, customer and supplier balances, inventory, fixed assets and payroll are kept in one system. No more consolidating data from separate spreadsheets and files."
       },
       {
         "id": "benefit-2",
-        "title": "Understand outstanding balances",
-        "text": "Review customer and supplier accounts and match documents with payments. This makes it easier to investigate outstanding amounts and prepare reconciliations."
+        "title": "Several companies, one database",
+        "text": "Keep the books of several legal entities in one database, with shared reference data and separate reports for each company."
       },
       {
         "id": "benefit-3",
-        "title": "Reduce re-entry between systems",
-        "text": "An agreed integration with your trade management system can transfer the required data into accounting. The transfer scope and rules are configured for your accounting workflow."
+        "title": "Clear customer and supplier balances",
+        "text": "Balances are traced through documents and payments. Exchange rates are loaded from the European Central Bank, and counterparty details are filled in from the registration number."
       },
       {
         "id": "benefit-4",
-        "title": "Reports that help you check the records",
-        "text": "Use accounting reports to review balances and movements. We help configure useful views and investigate discrepancies before closing a period."
+        "title": "Month-end closing step by step",
+        "text": "Period-closing operations run in a defined order, and standard reports help you check balances and movements before filing, including the VAT return."
+      },
+      {
+        "id": "benefit-5",
+        "title": "Connected to trade and payroll",
+        "text": "Data from 1C:Trade Management and the payroll system is transferred to accounting by agreed rules. Exchange with other systems is configured using XML and text formats."
+      },
+      {
+        "id": "benefit-6",
+        "title": "Role-based access and change history",
+        "text": "User access is set up by role, and the event log shows who changed what and when. The system runs in file mode or client-server mode for larger teams."
       }
     ],
-    "approachTitle": "Start with your accounting workflow",
-    "approachText": "We review your configuration, documents and integrations, then identify what can be handled through settings and what needs customisation. We agree on data checks before making changes. Reporting requirements, banking formats and local requirements are assessed for your particular version.",
-    "ctaText": "Tell us which tasks take up most of your accountant’s time. We will help identify what can be simplified.",
-    "ctaButton": "Discuss your accounting needs",
+    "approachTitle": "How we work",
+    "approachText": "We start with a review of your current system, documents, integrations and reporting requirements. We then demonstrate the solution on a demo database, migrate reference data and opening balances, check the data together with your accountant and train users. After go-live we provide ongoing support: updates, advice and remote assistance.",
+    "ctaText": "Tell us how your accounting works today and what takes the most time. We will suggest where to start.",
+    "ctaButton": "Discuss your accounting",
     "seo": {
-      "title": "Business Accounting | Avantime",
-      "description": "Business accounting with documents, payments, balances and reports. Configuration, customisation and data integration by Avantime."
+      "title": "1C Accounting in Latvia — implementation and support | Avantime",
+      "description": "Business accounting on 1C: bank, cash, balances, inventory, fixed assets, payroll and VAT in one database. Implementation and support by Avantime, 25+ years of experience."
     },
     "imageId": "accounting"
   },
