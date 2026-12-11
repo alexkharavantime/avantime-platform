@@ -287,7 +287,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
       description: 'Объединяем учёт, торговлю, склад и ваши цифровые сервисы в единую систему. Внедряем и развиваем решения на базе 1С, настраиваем обмен данными и помогаем сократить ручную работу.',
       primaryCta: 'Обсудить задачу',
       solutionsCta: 'Наши решения',
-      proofs: ['От первой консультации до поддержки', 'Интеграции без повторного ввода', 'Развитие автоматизации'],
+      proofs: ['Один из первых 1С-франчайзи в Латвии', 'Более 25 лет опыта с 1С', 'От первой консультации до поддержки'],
     },
     stripTitle: 'Решения для вашей работы',
     stripLinks: [
@@ -321,7 +321,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
       ],
     },
     contact: { eyebrow: 'Обсудим вашу задачу?', title: 'Поможем определить следующий шаг', text: 'Расскажите, что хотите улучшить: учёт, обмен данными, отчётность или работу пользователей. Можно начать с описания проблемы — мы поможем определить следующий шаг.', proofs: ['Изучим текущий процесс и ограничения', 'Определим ожидаемый результат', 'Предложим понятный формат первого этапа'] },
-    footer: { description: 'Внедрение и развитие решений на базе 1С, интеграции и поддержка автоматизации бизнеса.', solutions: 'Решения', implementation: 'Внедрение 1С', ai: 'AI для бизнеса', integrations: 'Интеграции и ЭДО', company: 'Компания', knowledge: 'База знаний', assistant: 'AI-консультант', portal: 'Кабинет клиента', location: 'Рига, Латвия', stack: '1С · AI · Cloud · Integrations · Agent+' },
+    footer: { description: 'Внедрение и развитие решений на базе 1С, интеграции и поддержка автоматизации бизнеса.', solutions: 'Решения', implementation: 'Внедрение 1С', ai: 'AI для бизнеса', integrations: 'Интеграции и ЭДО', company: 'Компания', knowledge: 'База знаний', assistant: 'AI-консультант', portal: 'Кабинет клиента', location: 'Kalnciema 87, Rīga, LV-1046', stack: '1С · AI · Cloud · Integrations · Agent+' },
   },
   lv: {
     hero: {
@@ -330,7 +330,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
       description: 'Apvienojam uzskaiti, tirdzniecību, noliktavu un jūsu digitālos pakalpojumus vienā sistēmā. Ieviešam un attīstām 1C risinājumus, iestatām datu apmaiņu un palīdzam samazināt manuālo darbu.',
       primaryCta: 'Pārrunāt uzdevumu',
       solutionsCta: 'Mūsu risinājumi',
-      proofs: ['No pirmās konsultācijas līdz atbalstam', 'Integrācijas bez atkārtotas ievades', 'Automatizācijas attīstība'],
+      proofs: ['Viens no pirmajiem 1C franšīzes partneriem Latvijā', 'Vairāk nekā 25 gadu pieredze ar 1C', 'No pirmās konsultācijas līdz atbalstam'],
     },
     stripTitle: 'Risinājumi jūsu darbam',
     stripLinks: [
@@ -364,7 +364,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
       ],
     },
     contact: { eyebrow: 'Pārrunāsim jūsu uzdevumu', title: 'Palīdzēsim noteikt nākamo soli', text: 'Pastāstiet, ko vēlaties uzlabot: uzskaiti, datu apmaiņu, pārskatus vai lietotāju darbu. Sāciet ar problēmas aprakstu — palīdzēsim noteikt nākamo soli.', proofs: ['Izpētīsim pašreizējo procesu un ierobežojumus', 'Noteiksim sagaidāmo rezultātu', 'Piedāvāsim saprotamu pirmo posmu'] },
-    footer: { description: '1C risinājumu ieviešana un attīstība, integrācijas un atbalsts praktiskai biznesa automatizācijai.', solutions: 'Risinājumi', implementation: '1C ieviešana', ai: 'AI uzņēmumam', integrations: 'Integrācijas un EDI', company: 'Uzņēmums', knowledge: 'Zināšanu bāze', assistant: 'AI konsultants', portal: 'Klienta kabinets', location: 'Rīga, Latvija', stack: '1C · AI · Mākonis · Integrācijas · Agent+' },
+    footer: { description: '1C risinājumu ieviešana un attīstība, integrācijas un atbalsts praktiskai biznesa automatizācijai.', solutions: 'Risinājumi', implementation: '1C ieviešana', ai: 'AI uzņēmumam', integrations: 'Integrācijas un EDI', company: 'Uzņēmums', knowledge: 'Zināšanu bāze', assistant: 'AI konsultants', portal: 'Klienta kabinets', location: 'Kalnciema 87, Rīga, LV-1046', stack: '1C · AI · Mākonis · Integrācijas · Agent+' },
   },
   en: {
     hero: {
@@ -373,7 +373,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
       description: 'We bring accounting, trade, inventory and your digital services into one system. We implement and develop 1C solutions, configure data exchange and help reduce manual work.',
       primaryCta: 'Discuss your task',
       solutionsCta: 'Our solutions',
-      proofs: ['From first consultation to support', 'Integrations without duplicate entry', 'Automation that keeps developing'],
+      proofs: ['One of the first 1C franchisees in Latvia', 'More than 25 years of 1C experience', 'From first consultation to support'],
     },
     stripTitle: 'Solutions for your work',
     stripLinks: [
@@ -407,7 +407,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
       ],
     },
     contact: { eyebrow: 'Discuss your task', title: 'We will help define the next step', text: 'Tell us what you want to improve: accounting, data exchange, reporting or user workflows. Start with the problem and we will help define the next step.', proofs: ['Review the current process and constraints', 'Define the expected result', 'Suggest a practical first stage'] },
-    footer: { description: '1C implementation and development, integrations and support for practical business automation.', solutions: 'Solutions', implementation: '1C implementation', ai: 'AI for business', integrations: 'Integrations and EDI', company: 'Company', knowledge: 'Knowledge base', assistant: 'AI consultant', portal: 'Client portal', location: 'Riga, Latvia', stack: '1C · AI · Cloud · Integrations · Agent+' },
+    footer: { description: '1C implementation and development, integrations and support for practical business automation.', solutions: 'Solutions', implementation: '1C implementation', ai: 'AI for business', integrations: 'Integrations and EDI', company: 'Company', knowledge: 'Knowledge base', assistant: 'AI consultant', portal: 'Client portal', location: 'Kalnciema 87, Rīga, LV-1046', stack: '1C · AI · Cloud · Integrations · Agent+' },
   },
 };
 
